@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menú</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Menú</h1>
+
+<div class="menu">
+
+<div class="item">
+<h3>Espresso</h3>
+<p>$2.00</p>
+<button onclick="addToCart('Espresso',2)">Agregar</button>
+</div>
+
+<div class="item">
+<h3>Latte</h3>
+<p>$3.50</p>
+<button onclick="addToCart('Latte',3.5)">Agregar</button>
+</div>
+
+<div class="item">
+<h3>Croissant</h3>
+<p>$2.50</p>
+<button onclick="addToCart('Croissant',2.5)">Agregar</button>
+</div>
+
+</div>
+
+<button onclick="viewCart()">Ver carrito</button>
+
+<script src="app.js"></script>
+
+</body>
+</html>
